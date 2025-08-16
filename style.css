@@ -1,0 +1,96 @@
+/* Reset básico */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* General */
+body {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background: #f9f3ec;
+  color: #333;
+}
+
+/* Navbar personalizado */
+.navbar {
+  background-color: #6c4c41 !important;
+  box-shadow: 0 3px 8px rgba(0, 0, 0, 0.2);
+}
+
+.navbar-brand {
+  font-weight: bold;
+  font-size: 1.4rem;
+}
+
+.navbar .nav-link {
+  color: #fcebd5 !important;
+  transition: color 0.3s ease;
+}
+
+.navbar .nav-link:hover {
+  color: #ffcb74 !important;
+}
+
+/* Botón de pedido */
+.btn-warning {
+  background-color: #f8b739;
+  border: none;
+  font-weight: bold;
+}
+
+.btn-warning:hover {
+  background-color: #e8a12c;
+}
+
+/* Título de sección */
+h2 {
+  font-size: 2.2rem;
+  color: #6c4c41;
+  font-weight: bold;
+}
+
+/* Cards de productos */
+.card {
+  border: none;
+  border-radius: 16px;
+  overflow: hidden;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.15);
+}
+
+.card-img-top {
+  height: 200px;
+  object-fit: cover;
+}
+
+/* Precio */
+.card .text-success {
+  font-size: 1.2rem;
+}
+
+/* Botón agregar */
+.btn-success {
+  background-color: #a97142;
+  border: none;
+  font-weight: bold;
+}
+
+.btn-success:hover {
+  background-color: #8d5d35;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  h2 {
+    font-size: 1.7rem;
+  }
+
+  .navbar-brand {
+    font-size: 1.2rem;
+  }
+}
